@@ -1,5 +1,5 @@
 # Resources4Professionals
-A community-led wiki covering all information regarding Aoedia and its products, tools and databases for the modern professional.
+A community-led wiki covering all open data information, tools and databases deemed useful for the modern professional.
 
 # About
 
